@@ -1,0 +1,10 @@
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\bin\Debug\2026 Project.exe.config
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\bin\Debug\2026 Project.exe
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\bin\Debug\2026 Project.pdb
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\2026 Project.csproj.AssemblyReference.cache
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\_2026_Project.Form1.resources
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\_2026_Project.Properties.Resources.resources
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\2026 Project.csproj.GenerateResource.cache
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\2026 Project.csproj.CoreCompileInputs.cache
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\2026 Project.exe
+C:\Users\Z Jabbar\Documents\Visual Studio 2022\Projects\2026 Project\2026 Project\2026 Project\obj\Debug\2026 Project.pdb

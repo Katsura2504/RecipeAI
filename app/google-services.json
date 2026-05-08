@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614408816149",
+    "project_id": "recipeai-93b65",
+    "storage_bucket": "recipeai-93b65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614408816149:android:7701c44e0e209ac1df301c",
+        "android_client_info": {
+          "package_name": "com.recipeai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2aKA7PxhMJKBavfZv629dMIUe3niUanw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

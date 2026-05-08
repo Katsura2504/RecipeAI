@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RecipeAI</string>
+    <string name="channel_name">Daily Meal Ideas</string>
+    <string name="channel_description">Daily recipe suggestions from your AI chef</string>
+    <string name="notification_title">🍳 Today\'s Meal Idea</string>
+    <string name="notification_text">Open RecipeAI for today\'s personalised recipe suggestion!</string>
+</resources>

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Z Jabbar\\Documents\\Visual Studio 2022\\Projects\\2026 Project\\2026 Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D00904F-F5F1-4447-BFA3-F8690E467306}|2026 Project\\2026 Project.csproj|c:\\users\\z jabbar\\documents\\visual studio 2022\\projects\\2026 project\\2026 project\\2026 project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1D00904F-F5F1-4447-BFA3-F8690E467306}|2026 Project\\2026 Project.csproj|solutionrelative:2026 project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D00904F-F5F1-4447-BFA3-F8690E467306}|2026 Project\\2026 Project.csproj|c:\\users\\z jabbar\\documents\\visual studio 2022\\projects\\2026 project\\2026 project\\2026 project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D00904F-F5F1-4447-BFA3-F8690E467306}|2026 Project\\2026 Project.csproj|solutionrelative:2026 project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Z Jabbar\\Documents\\Visual Studio 2022\\Projects\\2026 Project\\2026 Project\\2026 Project\\Form1.cs",
+              "RelativeDocumentMoniker": "2026 Project\\Form1.cs",
+              "ToolTip": "C:\\Users\\Z Jabbar\\Documents\\Visual Studio 2022\\Projects\\2026 Project\\2026 Project\\2026 Project\\Form1.cs*",
+              "RelativeToolTip": "2026 Project\\Form1.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:49:31.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Z Jabbar\\Documents\\Visual Studio 2022\\Projects\\2026 Project\\2026 Project\\2026 Project\\Form1.cs",
+              "RelativeDocumentMoniker": "2026 Project\\Form1.cs",
+              "ToolTip": "C:\\Users\\Z Jabbar\\Documents\\Visual Studio 2022\\Projects\\2026 Project\\2026 Project\\2026 Project\\Form1.cs [Design]*",
+              "RelativeToolTip": "2026 Project\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:46:41.361Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
